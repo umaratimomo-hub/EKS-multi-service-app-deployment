@@ -81,3 +81,5 @@ terraform.rc
 postgres/secret.yaml
 votes-backup.sql
 *.tar
+*.deb
+*.tar
